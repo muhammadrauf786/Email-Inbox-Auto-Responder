@@ -1,0 +1,20 @@
+[
+  {
+    "id": "msg_001",
+    "sender": "john.doe@example.com",
+    "subject": "Urgent: Server is down!",
+    "body": "Hello, our production server just crashed and we are losing money. Please help ASAP!"
+  },
+  {
+    "id": "msg_002",
+    "sender": "marketing@spammer.com",
+    "subject": "You won a free iPhone!",
+    "body": "Click here to claim your prize now before it's too late!"
+  },
+  {
+    "id": "msg_003",
+    "sender": "jane.smith@example.com",
+    "subject": "Question about pricing",
+    "body": "Hi there, I was wondering if you offer a discount for yearly subscriptions? Thanks."
+  }
+]
